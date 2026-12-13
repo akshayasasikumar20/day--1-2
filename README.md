@@ -4,9 +4,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0319-bulb-switcher](https://github.com/akshayasasikumar20/day--1-2/tree/master/0319-bulb-switcher) |
 | [1688-count-of-matches-in-tournament](https://github.com/akshayasasikumar20/day--1-2/tree/master/1688-count-of-matches-in-tournament) |
 ## Simulation
 |  |
 | ------- |
 | [1688-count-of-matches-in-tournament](https://github.com/akshayasasikumar20/day--1-2/tree/master/1688-count-of-matches-in-tournament) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/akshayasasikumar20/day--1-2/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
