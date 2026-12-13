@@ -6,10 +6,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0319-bulb-switcher](https://github.com/akshayasasikumar20/day--1-2/tree/master/0319-bulb-switcher) |
 | [1688-count-of-matches-in-tournament](https://github.com/akshayasasikumar20/day--1-2/tree/master/1688-count-of-matches-in-tournament) |
+| [2582-pass-the-pillow](https://github.com/akshayasasikumar20/day--1-2/tree/master/2582-pass-the-pillow) |
 ## Simulation
 |  |
 | ------- |
 | [1688-count-of-matches-in-tournament](https://github.com/akshayasasikumar20/day--1-2/tree/master/1688-count-of-matches-in-tournament) |
+| [2582-pass-the-pillow](https://github.com/akshayasasikumar20/day--1-2/tree/master/2582-pass-the-pillow) |
 ## Brainteaser
 |  |
 | ------- |
